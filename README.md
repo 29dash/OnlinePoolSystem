@@ -4,9 +4,16 @@
 
 ## Getting started
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
-
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+Online Poll with Live Results
+- Scenario: 
+  - A social media website wants a poll feature, where users can vote and see live results.
+- Requirements:
+  - Display a question with multiple answer options.
+  - Show live results as a bar graph after voting.
+- Features:
+  - JavaScript to handle vote counting and display results in real-time.
+  - CSS for a visually engaging poll with bar animations.
+  - Users can see the updated results.
 
 ## Add your files
 
